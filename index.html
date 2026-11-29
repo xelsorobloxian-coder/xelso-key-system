@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xelso Key System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">XELSO<span> HUB</span></div>
+        <div class="status">● KEY SYSTEM</div>
+    </header>
+
+    <main class="container">
+        <div class="lock-icon">🔐</div>
+        <div class="tag">✦ XELSO SECURITY</div>
+        <h1>GET YOUR <span>KEY.</span></h1>
+        <p class="description">
+            Welcome to the official Xelso Key System.
+            If you've completed the Rekonise steps, reveal your key below.
+        </p>
+
+        <div class="key-card" id="keyCard">
+            <div class="card-icon" id="cardIcon">🔒</div>
+            <h2 id="cardTitle">Key Ready</h2>
+            <p id="cardDescription">Press the button below to display your Xelso key.</p>
+
+            <div class="key-display" id="keyDisplay" aria-live="polite">
+                YOUR KEY IS LOCKED
+            </div>
+
+            <button class="unlock-btn" id="unlockBtn" type="button">
+                REVEAL MY KEY →
+            </button>
+
+            <button class="copy-btn" id="copyBtn" type="button" hidden>
+                COPY KEY
+            </button>
+
+            <p class="small-text" id="statusText" aria-live="polite">
+                Complete the Rekonise steps before continuing.
+            </p>
+        </div>
+
+        <div class="security">
+            <span>⚡</span> Xelso Key System
+            <span>•</span>
+            <span>🔑</span> Key access
+        </div>
+    </main>
+
+    <footer>© 2026 Xelso Hub. All rights reserved.</footer>
+    <script src="script.js"></script>
+</body>
+</html>
